@@ -1,0 +1,3 @@
+[submodule "lib/s3-website-uploader"]
+	path = lib/s3-website-uploader
+	url = git@github.com:kabaka/s3-website-uploader.git
